@@ -1,0 +1,22 @@
+#por-que-investir-artigo {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+    margin-left: 190px;
+}
+
+#por-que-investir {
+    margin-left: 60px;
+}
+
+#motivos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+li {
+    list-style-type: none;
+}

@@ -1,0 +1,31 @@
+#solite-orcamento {
+    width: 60%;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 20px;
+    margin-top: 30px;
+
+    width: 765px;
+}
+
+input {
+    width: 70%;
+    height: 25px;
+}
+
+textarea {
+    width: 537px;
+    height: 100px;
+}
+
+button {
+    background-color: rgb(47, 133, 90);
+    width: 540px;
+    height: 40px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}

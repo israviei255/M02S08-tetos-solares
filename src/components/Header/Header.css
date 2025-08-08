@@ -1,0 +1,12 @@
+#cabecalho {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background-color: rgb(3, 71, 50);
+  color: white;
+  height: 15vh;
+  font-size: small;
+  border-top: 15px solid white;
+}
